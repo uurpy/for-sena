@@ -8,10 +8,10 @@ Sena için hazırlanmış, zarftan çıkan bir af mektubu + sevimli sürpriz iç
 `index.html` içindeki `const CONTENT = { ... }` bloğunu düzenle:
 - `name`: isim (sayfadaki tüm isimler otomatik güncellenir)
 - `verses`: mektubun paragrafları (sırayla açılır)
-- `dodgeLines`: "Hayır" butonu kaçarken çıkan şakalar
+- `dodgeLabels`: "Hayır" butonu kaçarken aldığı sıralı laflar
 - `finalNoLabel`: kaçma bittiğinde butonun son hâli
 
-Söz kartındaki üç maddeyi değiştirmek için `scene-yes` bölümündeki `.promise` satırlarını düzenle.
+Affedildikten sonraki tek satırlık sözü değiştirmek için `scene-yes` bölümündeki `.final-note` metnini düzenle.
 
 ## Güncellemeyi yayınlama
 ```bash
