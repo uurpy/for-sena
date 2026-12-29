@@ -545,6 +545,12 @@
     $("timeBtn").addEventListener("click", () => showScene("scene-time"));
     document.querySelectorAll("[data-restart]").forEach(b => b.addEventListener("click", () => {
       $("petals").innerHTML = "";
+      dodges = 0;
+      noBtn.textContent = "Hayır 😤";
+      noBtn.style.left = "";
+      noBtn.style.top = "";
+      noBtn.classList.add("btn-ghost");
+      noBtn.classList.remove("btn-primary");
       showScene("scene-envelope");
     }));
   </script>
