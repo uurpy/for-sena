@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6efe4">
+  <meta name="theme-color" content="#fbf4f5">
   <title>Sena'ya</title>
   <meta name="description" content="Sena'ya bir mektup.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,14 +11,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --paper: #f6efe4;
-      --card: #fffaf1;
-      --ink: #3d2f2a;
-      --ink-soft: #6e5a51;
-      --rose: #c46b78;
-      --rose-deep: #a85160;
-      --sage: #7f927d;
-      --shadow: 0 24px 60px rgba(94, 64, 52, .13), 0 4px 14px rgba(94, 64, 52, .07);
+      --paper: #fbf4f5;
+      --card: #ffffff;
+      --ink: #3f3038;
+      --ink-soft: #7b6570;
+      --rose: #d97b96;
+      --rose-deep: #b85c79;
+      --shadow: 0 24px 60px rgba(152, 86, 108, .13), 0 4px 14px rgba(152, 86, 108, .07);
       --serif: "Cormorant Garamond", Georgia, "Palatino Linotype", serif;
       --hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
     }
@@ -31,8 +30,8 @@
       color: var(--ink);
       font-family: var(--serif);
       background:
-        radial-gradient(circle at 18% 12%, rgba(244, 211, 205, .5), transparent 42%),
-        radial-gradient(circle at 86% 84%, rgba(222, 231, 214, .4), transparent 44%),
+        radial-gradient(circle at 18% 12%, rgba(250, 205, 220, .55), transparent 42%),
+        radial-gradient(circle at 86% 84%, rgba(255, 255, 255, .85), transparent 44%),
         var(--paper);
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
@@ -97,8 +96,8 @@
     .envelope {
       position: relative;
       height: 218px;
-      background: linear-gradient(160deg, #f3e7d5, #e8d7c0);
-      border: 1px solid rgba(122, 91, 72, .18);
+      background: linear-gradient(160deg, #fdeef1, #f8dfe7);
+      border: 1px solid rgba(184, 92, 121, .2);
       border-radius: 8px;
       box-shadow: var(--shadow);
       overflow: visible;
@@ -109,7 +108,7 @@
       position: absolute;
       inset: 0;
       border-radius: 8px;
-      background: linear-gradient(180deg, #f1e3cf, #ead9c2);
+      background: linear-gradient(180deg, #fcf0f3, #f8e2e9);
       clip-path: polygon(0 100%, 50% 44%, 100% 100%);
       z-index: 3;
     }
@@ -119,8 +118,8 @@
       inset: 0;
       border-radius: 8px;
       background:
-        linear-gradient(145deg, transparent 49.6%, rgba(122, 91, 72, .14) 50%, transparent 50.4%),
-        linear-gradient(-145deg, transparent 49.6%, rgba(122, 91, 72, .14) 50%, transparent 50.4%);
+        linear-gradient(145deg, transparent 49.6%, rgba(184, 92, 121, .14) 50%, transparent 50.4%),
+        linear-gradient(-145deg, transparent 49.6%, rgba(184, 92, 121, .14) 50%, transparent 50.4%);
       z-index: 1;
     }
 
@@ -132,8 +131,8 @@
       height: 150px;
       background: var(--card);
       border-radius: 3px;
-      border: 1px solid rgba(122, 91, 72, .15);
-      box-shadow: 0 6px 18px rgba(94, 64, 52, .1);
+      border: 1px solid rgba(184, 92, 121, .16);
+      box-shadow: 0 6px 18px rgba(152, 86, 108, .1);
       display: grid;
       place-items: center;
       z-index: 2;
@@ -147,12 +146,12 @@
       position: absolute;
       inset: 0 0 auto;
       height: 118px;
-      background: linear-gradient(180deg, #f7ecda, #ebdac3);
+      background: linear-gradient(180deg, #fff6f8, #f9e4ea);
       clip-path: polygon(0 0, 100% 0, 50% 100%);
       transform-origin: top center;
       transition: transform .8s cubic-bezier(.4, 0, .2, 1), z-index 0s .35s;
       z-index: 4;
-      filter: drop-shadow(0 3px 3px rgba(94, 64, 52, .1));
+      filter: drop-shadow(0 3px 3px rgba(152, 86, 108, .1));
     }
 
     .wax {
@@ -163,12 +162,12 @@
       width: 54px;
       height: 54px;
       border-radius: 50%;
-      background: radial-gradient(circle at 35% 30%, #dd8e98, var(--rose-deep) 68%, #8f3f4d);
-      box-shadow: 0 4px 10px rgba(120, 51, 63, .35), inset 0 1px 2px rgba(255,255,255,.45);
+      background: radial-gradient(circle at 35% 30%, #ef9fb3, var(--rose-deep) 68%, #95435f);
+      box-shadow: 0 4px 10px rgba(149, 67, 95, .35), inset 0 1px 2px rgba(255,255,255,.45);
       display: grid;
       place-items: center;
       z-index: 5;
-      color: #fff3ee;
+      color: #fff4f8;
       transition: opacity .35s ease, transform .5s ease;
     }
 
@@ -186,21 +185,21 @@
       border: 1.5px solid transparent;
       cursor: pointer;
       transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
-      box-shadow: 0 8px 22px rgba(168, 81, 96, .18);
+      box-shadow: 0 8px 22px rgba(184, 92, 121, .18);
     }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(168, 81, 96, .24); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(184, 92, 121, .24); }
     .btn:active { transform: translateY(0); }
     .btn:focus-visible, .link-btn:focus-visible {
-      outline: 3px solid var(--sage);
+      outline: 3px solid var(--rose-deep);
       outline-offset: 3px;
     }
-    .btn-primary { background: var(--rose); color: #fffaf5; }
+    .btn-primary { background: var(--rose); color: #ffffff; }
     .btn-primary:hover { background: var(--rose-deep); }
     .btn-ghost {
       background: var(--card);
       color: var(--ink-soft);
-      border-color: rgba(122, 91, 72, .28);
-      box-shadow: 0 6px 16px rgba(94, 64, 52, .08);
+      border-color: rgba(184, 92, 121, .28);
+      box-shadow: 0 6px 16px rgba(152, 86, 108, .08);
     }
     .link-btn {
       background: none;
@@ -211,7 +210,7 @@
       cursor: pointer;
       padding: 8px 14px;
       text-decoration: underline;
-      text-decoration-color: rgba(196, 107, 120, .4);
+      text-decoration-color: rgba(217, 123, 150, .45);
       text-underline-offset: 5px;
     }
     .link-btn:hover { color: var(--rose-deep); }
@@ -227,7 +226,7 @@
     .letter-sheet {
       position: relative;
       background: var(--card);
-      border: 1px solid rgba(122, 91, 72, .16);
+      border: 1px solid rgba(184, 92, 121, .16);
       border-radius: 4px;
       box-shadow: var(--shadow);
       padding: clamp(32px, 6vw, 56px) clamp(24px, 6vw, 58px);
@@ -238,7 +237,7 @@
       position: absolute;
       top: 0; bottom: 0; left: 22px;
       width: 1px;
-      background: rgba(196, 107, 120, .18);
+      background: rgba(217, 123, 150, .2);
     }
 
     .salutation {
@@ -271,7 +270,7 @@
     /* Sürpriz ve son ekranlar */
     .question-card {
       background: var(--card);
-      border: 1px solid rgba(122, 91, 72, .16);
+      border: 1px solid rgba(184, 92, 121, .16);
       border-radius: 10px;
       box-shadow: var(--shadow);
       padding: clamp(32px, 6vw, 52px) clamp(20px, 5vw, 44px);
