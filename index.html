@@ -239,6 +239,18 @@
       width: 1px;
       background: rgba(217, 123, 150, .2);
     }
+    .letter-sheet .bunny-tl {
+      position: absolute; width: 28px; height: auto; top: 10px; left: 10px; pointer-events: none;
+    }
+    .letter-sheet .bunny-tr {
+      position: absolute; width: 28px; height: auto; top: 10px; right: 10px; pointer-events: none;
+    }
+    .letter-sheet .bunny-bl {
+      position: absolute; width: 28px; height: auto; bottom: 10px; left: 10px; pointer-events: none;
+    }
+    .letter-sheet .bunny-br {
+      position: absolute; width: 28px; height: auto; bottom: 10px; right: 10px; pointer-events: none;
+    }
 
     .salutation {
       font-family: var(--hand);
@@ -367,6 +379,10 @@
     <!-- Mektup -->
     <section class="scene" id="scene-letter" aria-labelledby="letter-title" hidden>
       <div class="letter-sheet">
+        <img class="bunny-tl" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
+        <img class="bunny-tr" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
+        <img class="bunny-bl" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
+        <img class="bunny-br" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
         <p class="salutation" id="letter-title"><span data-name>Sena</span>,</p>
         <div id="verses"></div>
         <p class="signature" id="signature" hidden><span data-name>Uğur</span></p>
