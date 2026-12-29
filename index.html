@@ -496,12 +496,14 @@
       const minY = b.height / 2 + pad;
       const maxY = Math.max(minY, s.height - (y.height + 18) - b.height / 2);
 
+      const curX = parseFloat(noBtn.style.left) || s.width * .65;
+      const curY = parseFloat(noBtn.style.top) || 24;
       let x, top, tries = 0;
       do {
         x = minX + Math.random() * (maxX - minX);
         top = minY + Math.random() * (maxY - minY);
         tries++;
-      } while (Math.abs(x - s.width / 2) < 120 && Math.abs(top - (s.height - b.height / 2 - 6)) < 70 && tries < 30);
+      } while (Math.hypot(x - curX, top - curY) < 90 && tries < 40);
 
       noBtn.style.left = x + "px";
       noBtn.style.top = top + "px";
