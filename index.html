@@ -486,7 +486,7 @@
     const maxDodges = CONTENT.dodgeLabels.length;
 
     function moveNo() {
-      if (reduceMotion || dodges >= maxDodges) return;
+      if (dodges >= maxDodges) return;
       const s = stage.getBoundingClientRect();
       const b = noBtn.getBoundingClientRect();
       const y = yesBtn.getBoundingClientRect();
