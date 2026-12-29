@@ -229,7 +229,7 @@
       border: 1px solid rgba(184, 92, 121, .16);
       border-radius: 4px;
       box-shadow: var(--shadow);
-      padding: clamp(32px, 6vw, 56px) clamp(24px, 6vw, 58px);
+      padding: clamp(32px, 6vw, 56px) clamp(24px, 6vw, 58px) clamp(56px, 12vw, 96px);
       transform: rotate(-.4deg);
     }
     .letter-sheet::before {
@@ -239,17 +239,15 @@
       width: 1px;
       background: rgba(217, 123, 150, .2);
     }
-    .letter-sheet .bunny-tl {
-      position: absolute; width: 28px; height: auto; top: 10px; left: 10px; pointer-events: none;
-    }
-    .letter-sheet .bunny-tr {
-      position: absolute; width: 28px; height: auto; top: 10px; right: 10px; pointer-events: none;
-    }
-    .letter-sheet .bunny-bl {
-      position: absolute; width: 28px; height: auto; bottom: 10px; left: 10px; pointer-events: none;
-    }
-    .letter-sheet .bunny-br {
-      position: absolute; width: 28px; height: auto; bottom: 10px; right: 10px; pointer-events: none;
+    .letter-sheet .bunny-left {
+      position: absolute;
+      left: -24px;
+      bottom: -30px;
+      width: clamp(112px, 26vw, 165px);
+      height: auto;
+      pointer-events: none;
+      transform: rotate(-4deg);
+      filter: drop-shadow(0 6px 12px rgba(152, 86, 108, .18));
     }
 
     .salutation {
@@ -379,10 +377,7 @@
     <!-- Mektup -->
     <section class="scene" id="scene-letter" aria-labelledby="letter-title" hidden>
       <div class="letter-sheet">
-        <img class="bunny-tl" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
-        <img class="bunny-tr" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
-        <img class="bunny-bl" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
-        <img class="bunny-br" src="assets/17-ui-kart-tavsan.png" alt="" aria-hidden="true">
+        <img class="bunny-left" src="assets/03-kalp-sarilan-buyuk.png" alt="" aria-hidden="true">
         <p class="salutation" id="letter-title"><span data-name>Sena</span>,</p>
         <div id="verses"></div>
         <p class="signature" id="signature" hidden><span data-name>Uğur</span></p>
